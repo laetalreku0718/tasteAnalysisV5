@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gx_grid",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ 108.00040816130155, 20.5 ], [ 107.99999999991617, 26.5 ] ] } }
+]
+}
